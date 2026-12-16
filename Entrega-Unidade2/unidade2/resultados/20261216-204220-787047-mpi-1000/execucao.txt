@@ -1,0 +1,52 @@
+make: Entering directory '/home/ubuntu/lab/projeto/unidade2'
+make -C .. bin
+make[1]: Entering directory '/home/ubuntu/lab/projeto'
+make[1]: 'bin' is up to date.
+make[1]: Leaving directory '/home/ubuntu/lab/projeto'
+make -C .. bin/matmul_o3
+make[1]: Entering directory '/home/ubuntu/lab/projeto'
+make[1]: 'bin/matmul_o3' is up to date.
+make[1]: Leaving directory '/home/ubuntu/lab/projeto'
+python3 medir.py mpi 1000 4
+A = 1000 x 1000, B = 1000 x 1000. Conferindo os arquivos binários...
+OK: referência da 1ª unidade (matmul_o3)
+OK: mpi coincide com a referência. 0=mpi1 1=mpi2 2=mpi3
+Rodada 1/35 validada.
+Rodada 2/35 validada.
+Rodada 3/35 validada.
+Rodada 4/35 validada.
+Rodada 5/35 validada.
+Rodada 6/35 validada.
+Rodada 7/35 validada.
+Rodada 8/35 validada.
+Rodada 9/35 validada.
+Rodada 10/35 validada.
+Rodada 11/35 validada.
+Rodada 12/35 validada.
+Rodada 13/35 validada.
+Rodada 14/35 validada.
+Rodada 15/35 validada.
+Rodada 16/35 validada.
+Rodada 17/35 validada.
+Rodada 18/35 validada.
+Rodada 19/35 validada.
+Rodada 20/35 validada.
+Rodada 21/35 validada.
+Rodada 22/35 validada.
+Rodada 23/35 validada.
+Rodada 24/35 validada.
+Rodada 25/35 validada.
+Rodada 26/35 validada.
+Rodada 27/35 validada.
+Rodada 28/35 validada.
+Rodada 29/35 validada.
+Rodada 30/35 validada.
+Rodada 31/35 validada.
+Rodada 32/35 validada.
+Rodada 33/35 validada.
+Rodada 34/35 validada.
+Rodada 35/35 validada.
+seq: 30.847070 s, IC 95% ± 0.148089 s, speedup 1.000x
+mpi: 4.348528 s, IC 95% ± 0.032199 s, speedup 7.094x
+Resultados em resultados/20261216-204220-787047-mpi-1000
+make: Leaving directory '/home/ubuntu/lab/projeto/unidade2'
